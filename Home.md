@@ -1,6 +1,3 @@
-# Project Tech
-
-
 # Front-end
 
 ## Progressive enhancement
@@ -15,5 +12,3 @@ Daarna voeg je de CSS toe om het er visueel beter uit te laten zien.
 Uiteindelijk gebruik je JS om de usability van de website te verbeteren.
 
 ![Met JS](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/e7c971e6-8df6-4646-8076-4ae635cb3f48/navigation-3.png)
-
-# Back-end
