@@ -16,5 +16,8 @@ Uiteindelijk gebruik je JS om de usability van de website te verbeteren.
 
 Het voordeel van progressive enhancement is dat je een sterke, functionele basis hebt van de website. Als er dus iets mis gaat bij het stylen of het maken van complexere interfaces, dan kun je altijd terugvallen op deze basis.
 Ook weet je op deze manier zeker dat het belangrijkste gedeelte van de website zichtbaar is en werkt op alle browsers, namelijk de content. Zo kun je dus in één keer de code schrijven voor alle browsers en hoef je niet aparte code per browser te schrijven om ervoor te zorgen dat het goed werkt.
+De website is ook met toetsenbord of screenreader gemakkelijk te gebruiken.
 
-Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Geraadpleegd van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+**Bronnen:**
+-Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Geraadpleegd van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+-February 11, B. W. C. O. (2018, 19 november). Progressive Enhancement 101: Overview and Best Practices. Geraadpleegd van https://www.webfx.com/blog/web-design/progressive-enhancement/
