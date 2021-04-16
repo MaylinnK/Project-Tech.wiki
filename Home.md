@@ -20,6 +20,7 @@ Ook weet je op deze manier zeker dat het belangrijkste gedeelte van de website z
 De website is ook met toetsenbord of screenreader gemakkelijk te gebruiken.
 
 **Bronnen:**
+
 -Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Geraadpleegd van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
 -February 11, B. W. C. O. (2018, 19 november). Progressive Enhancement 101: Overview and Best Practices. Geraadpleegd van https://www.webfx.com/blog/web-design/progressive-enhancement/
