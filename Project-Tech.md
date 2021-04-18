@@ -24,3 +24,7 @@ Gamers die via steam spelen en een vriend zoeken om hun favoriete spel mee te sp
 Met de app kunnen gebruikers hun steam account koppelen, waardoor de app hun gametijd per spel doorkrijgt. Gebaseerd op deze gametijden kan de app de gebruiker koppelen aan andere spelers die ook veel tijd aan dezelfde spellen besteden.
 
 ### Wireframe
+![Startscherm](https://raw.githubusercontent.com/MaylinnK/Project-Tech/main/img/Scherm1.PNG)
+![Scherm 2](https://raw.githubusercontent.com/MaylinnK/Project-Tech/main/img/scherm2.PNG)
+![Scherm 3](https://raw.githubusercontent.com/MaylinnK/Project-Tech/main/img/scherm3.PNG)
+![Scherm 4](https://raw.githubusercontent.com/MaylinnK/Project-Tech/main/img/scherm4.PNG)
