@@ -22,3 +22,30 @@ De website is ook met toetsenbord of screenreader gemakkelijk te gebruiken.
 -Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Geraadpleegd van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
 -February 11, B. W. C. O. (2018, 19 november). Progressive Enhancement 101: Overview and Best Practices. Geraadpleegd van https://www.webfx.com/blog/web-design/progressive-enhancement/
+
+## Chapter 4: 'Data Structures: Objects and Arrays
+**Arrays**
+
+Data type to store sequences of values. First index is 0.
+
+let listOfNumbers = [2, 3, 5, 7, 11];  
+console.log(listOfNumbers[2]);  
+// → 5
+
+myString.lenth = Lenth of a string  
+myString.value = Property(ies) of myString
+
+***
+
+if (validBindingName == 'true') {  
+  value.propertyName;  
+}
+
+else if (validBindingName == 'false') {  
+  value["Property Name"];  
+}
+
+***
+
+array.push(5) = add '5' to the end of the array  
+array.pop() = remove last value in array
