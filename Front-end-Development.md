@@ -49,3 +49,16 @@ else if (validBindingName == 'false') {
 
 array.push(5) = add '5' to the end of the array  
 array.pop() = remove last value in array
+
+Object values can be changed  
+Var cant have a block scope  
+Let can have a block scope
+
+***
+
+const:  
+const score = {visitors: 0, home: 0};  
+// This is okay  
+score.visitors = 1;  
+// This isn't allowed  
+score = {visitors: 1, home: 1};  
