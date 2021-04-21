@@ -113,7 +113,7 @@ console.log(String(6).padStart(3, "0"));
 // → 006
 
 
-## Chapter 13: 'Data Structures: Objects and Arrays
+## Chapter 13: 'JavaScript and the Browser'
 
 1950: Computer networks were created. Computers exchanged data through cable connection.  
 1980: Internet was created.  
@@ -137,4 +137,39 @@ URL: protocol|server|path
 
 HTML = HyperText Markup Language  
 Javascript on certain websites can infect your computer with viruses, this is why certain browsers limit the things you can do with Javascript.  
-Browsers used to be filled with bugs and all worked differently, making it hard to build websites at that time.
+Browsers used to be filled with bugs and all worked differently, making it hard to build websites at that time.  
+Browsers are way less buggy now and act more uniform, making it easier to build websites for them.
+
+
+## Chapter 14: The 'Document Object Model'
+
+Each HTML element is an object, which can be interacted with to find out what objects and text it contains. This is also called the Document Object Model (DOM).  
+
+The 'document' binding gives access to these objects. 'documentElement' will refer to an element inside the <html> tag.
+
+DOM node objects have a nodeType property which has a code that identifies the type of node. 
+
+getElementsByTagName() = Get an element by writing the name of the tag, selects all elements with this tagname.  
+getElementById() = Get an element by writing the id of the element. Will only select elements with that id.  
+getElementsByClassName = Get elements by writing their class name. Will select a string of all elements with written class name.  
+These selectors are live.
+
+createTextNode = Creates a text node in the HTML.
+
+document.createElement() = Create empty element of written type.
+
+Block elements = Start on a new line.  
+Inline elements = Start on the same line  
+getBoundingClientRec = Returns object with top, bottom left and right properties in pixels from the top left of the screen.
+
+If your script constantly switches between reading and changing the DOM layout information, it will run very slow.
+
+It is possible to change the style properties of elements on a page through JavaScript.  
+Property names with "-" are changed to camelCase. So font-family is changed to fontFamily/
+
+CSS = Cascading Style Sheets
+
+querySelectorAll() = Selects all elements that match written tag name. querySelectorAll() is _not_ live.  
+querySelector() = Selects a single element with the matching tag name. If there are multiple matches, the first one will be selected.
+
+requestAnimationFrame = Keeps an animation running after the script is finished
