@@ -23,7 +23,7 @@ De website is ook met toetsenbord of screenreader gemakkelijk te gebruiken.
 
 -February 11, B. W. C. O. (2018, 19 november). Progressive Enhancement 101: Overview and Best Practices. Geraadpleegd van https://www.webfx.com/blog/web-design/progressive-enhancement/
 
-## Chapter 4: 'Data Structures: Objects and Arrays
+## Chapter 4: 'Data Structures: Objects and Arrays'
 **Arrays**
 
 Data type to store sequences of values. First index is 0.
@@ -62,3 +62,55 @@ const score = {visitors: 0, home: 0};
 score.visitors = 1;  
 // This isn't allowed  
 score = {visitors: 1, home: 1};  
+
+***
+
+let todoList = [];  
+function remember(task) {  
+  todoList.push(task);  
+}
+
+function getTask() {  
+  return todoList.shift();  
+}
+
+function rememberUrgently(task) {  
+  todoList.unshift(task);  
+}
+
+remember(task) = add task to start of array  
+getTask() = get and remove first task in array  
+rememberUrgently(task) = add task to end of array
+
+***
+
+console.log([1, 2, 3, 2, 1].indexOf(2));  
+// → 1  
+console.log([1, 2, 3, 2, 1].lastIndexOf(2));  
+// → 3  
+console.log([0, 1, 2, 3, 4].slice(2, 4));  
+// → [2, 3]  
+console.log([0, 1, 2, 3, 4].slice(2));  
+// → [2, 3, 4]  
+
+.indexOf() / lastIndexOf() = will return index of where the given value was found in the array, or -1 if it wasnt found.  
+.slice() = will return all elements between the given start and end indexes. Start is included, end is not.
+
+console.log("one two three".indexOf("ee"));  
+// → 11
+
+***
+
+
+console.log("  okay \n ".trim());
+// → okay
+
+.trim removes whitespaces
+
+***
+
+console.log(String(6).padStart(3, "0"));
+// → 006
+
+
+## Chapter 13: 'Data Structures: Objects and Arrays
