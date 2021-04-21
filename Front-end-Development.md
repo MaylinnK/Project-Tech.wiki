@@ -114,3 +114,27 @@ console.log(String(6).padStart(3, "0"));
 
 
 ## Chapter 13: 'Data Structures: Objects and Arrays
+
+1950: Computer networks were created. Computers exchanged data through cable connection.  
+1980: Internet was created.  
+Network protocols describe styles of communication over a network.  
+-Sending emails  
+-Fetching emails  
+-Sharing files  
+-Controlling infected computers
+
+HTTP = HyperText Transfer Protocol  
+protocol for receiving named resources such as web pages, pictures or information.  
+GET /index.html HTTP/1.1  
+Requester has to request using the name of the resource and version of the protocol.
+
+TCP = Transmission Control Protocol  
+If a computer sends an email, the sending computer is the _client_. The client connects to the receiving computer through a port. The receiving computer is called the _server_. The email can then be read on the receiving computer.
+
+Machines connected to the web listen on port 80 with the HTTP protocol. Documents on the web are named by a URL (Uniform Resource Locator).  
+http://eloquentjavascript.net/13_browser.html  
+URL: protocol|server|path
+
+HTML = HyperText Markup Language  
+Javascript on certain websites can infect your computer with viruses, this is why certain browsers limit the things you can do with Javascript.  
+Browsers used to be filled with bugs and all worked differently, making it hard to build websites at that time.
