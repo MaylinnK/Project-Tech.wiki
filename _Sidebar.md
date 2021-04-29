@@ -1,7 +1,7 @@
 # Concept
 * [Idee](https://github.com/MaylinnK/Project-Tech/wiki/Idee)
 * [Job stories](https://github.com/MaylinnK/Project-Tech/wiki/Job-stories)
-* Requirements
+* [Requirements](https://github.com/MaylinnK/Project-Tech/wiki/Requirements)
 * Schermen
 
 # Front-end
