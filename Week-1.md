@@ -1,6 +1,4 @@
-# Week 1
-
-## Progressive enhancement
+# Progressive enhancement
 
 Progressive enhancement houdt in dat je je website opbouwt uit 3 lagen, HTML>CSS>JS. De website moet met de eerste laag, dus alleen de HTML, al helemaal functioneel zijn. Dit betekent dat je van tevoren moet uitplannen hoe je je website gaat opbouwen uit HTML.
 
@@ -28,7 +26,7 @@ De website is ook met toetsenbord of screenreader gemakkelijk te gebruiken.
 
 
 
-### Chapter 4: 'Data Structures: Objects and Arrays'
+# Chapter 4: 'Data Structures: Objects and Arrays'
 **Arrays**
 
 Data type to store sequences of values. First index is 0.
@@ -119,7 +117,7 @@ console.log(String(6).padStart(3, "0"));
 
 
 
-### Chapter 13: 'JavaScript and the Browser'
+# Chapter 13: 'JavaScript and the Browser'
 
 1950: Computer networks were created. Computers exchanged data through cable connection.  
 1980: Internet was created.  
@@ -148,7 +146,7 @@ Browsers are way less buggy now and act more uniform, making it easier to build 
 
 
 
-### Chapter 14: The 'Document Object Model'
+# Chapter 14: The 'Document Object Model'
 
 Each HTML element is an object, which can be interacted with to find out what objects and text it contains. This is also called the Document Object Model (DOM).  
 
