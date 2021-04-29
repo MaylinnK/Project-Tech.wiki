@@ -5,7 +5,7 @@
 * Schermen
 
 # Front-end
-* Week 1
+* [Week 1](https://github.com/MaylinnK/Project-Tech/wiki/Week-1)
 * Week 2
 * Week 3
 
