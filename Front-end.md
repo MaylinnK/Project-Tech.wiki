@@ -1,8 +1,6 @@
-# Front-end
+# Week 1
 
-## Week 1
-
-### Progressive enhancement
+## Progressive enhancement
 
 Progressive enhancement houdt in dat je je website opbouwt uit 3 lagen, HTML>CSS>JS. De website moet met de eerste laag, dus alleen de HTML, al helemaal functioneel zijn. Dit betekent dat je van tevoren moet uitplannen hoe je je website gaat opbouwen uit HTML.
 
