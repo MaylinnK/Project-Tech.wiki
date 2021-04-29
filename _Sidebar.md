@@ -1,6 +1,6 @@
 # Concept
 * [Idee](https://github.com/MaylinnK/Project-Tech/wiki/Idee)
-* Job stories
+* [Job stories](https://github.com/MaylinnK/Project-Tech/wiki/Job-stories)
 * Requirements
 * Schermen
 
