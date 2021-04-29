@@ -1,5 +1,5 @@
 # Concept
-* Idee
+* [Idee](https://github.com/MaylinnK/Project-Tech/wiki/Idee)
 * Job stories
 * Requirements
 * Schermen
