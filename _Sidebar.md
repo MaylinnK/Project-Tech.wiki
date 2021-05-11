@@ -6,8 +6,7 @@
 
 # Configuration
 * Version Control
-* Text Editor
-* Command Line
+* [Text editor/command line](https://github.com/MaylinnK/Project-Tech/wiki/Text-editor-command-line)
 * Coding standards
 * Linters
 * Deployment
