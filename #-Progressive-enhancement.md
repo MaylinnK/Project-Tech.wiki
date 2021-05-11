@@ -16,7 +16,7 @@ Eventually, you use Javascript to improve the usability of the interface
 
 ![Met JS](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/e7c971e6-8df6-4646-8076-4ae635cb3f48/navigation-3.png)
 
-Writing your website this way means the most important part, the content, will be visible to your users on any browser. You will only have to write one code for all browsers for it this way, instead of a seperate code per browser, since all browsers load HTML the same. Additionally, keyboard-only users can also easily use your website this way
+Writing your website this way means the most important part, the content, will be visible to your users on any browser. You will only have to write one code for all browsers for it this way, instead of a seperate code per browser, since all browsers load HTML the same. Additionally, keyboard-only users can also easily use your website this way.
 
 **Bronnen:**
 
