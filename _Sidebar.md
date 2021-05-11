@@ -23,3 +23,4 @@
 # Front-end summaries
 * [Week 1](https://github.com/MaylinnK/Project-Tech/wiki/Week-1)
 * [Week 2](https://github.com/MaylinnK/Project-Tech/wiki/Week-2)
+
