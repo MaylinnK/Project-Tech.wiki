@@ -12,7 +12,7 @@
 * Deployment
 
 # Server-side
-* Templating engine
+* [Templating engine](https://github.com/MaylinnK/Project-Tech/wiki/Templating-engine)
 * Database structure
 
 # Client-side
