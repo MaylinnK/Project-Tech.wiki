@@ -16,7 +16,7 @@
 * Database structure
 
 # Client-side
-* Javascript concepts
+* [Progressive enhancement](https://github.com/MaylinnK/Project-Tech/wiki/Progressive-enhancement)
 * Component
 
 # Front-end summaries
