@@ -1,6 +1,7 @@
 # Text editor
 I used Atom at the start of this project, but after multiple recommendations from both students and teachers, I decided to try out Visual Studio Code.   Something I instantly preferred about VSCode compared to Atom is that it had packages preinstalled, like a formatter that can format multiple languages.  
-While i had seperate formatters installed per language in Atom.   Also, VSCode had a lot of features that Atom only had if you installed the package for it, like using the terminal.  
+While i had seperate formatters installed per language in Atom.  
+Also, VSCode had a lot of features that Atom only had if you installed the package for it, like using the terminal.  
 Using the terminal in my text editor was a lot more convenient than having it in a seperate window.
 
 
