@@ -4,7 +4,7 @@ Progressive enhancement means building your website in three layers, starting wi
 Building a website this way means planning from the start how you will build your functional website in HTML.
 
 In this example, you can clearly see how progressive enhancement is applied:  
-You start with the HTML. The interface doesn't look nice, but it is functional.
+You start with the HTML. The interface doesn't look that nice, but it is functional.
 
 ![Alleen HTML](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/3b06332d-a48a-4a05-a4d8-a66a47d8338b/navigation-1.png)
 
@@ -20,6 +20,6 @@ Writing your website this way means the most important part, the content, will b
 
 **Bronnen:**
 
--Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Geraadpleegd van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+-Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
--February 11, B. W. C. O. (2018, 19 november). Progressive Enhancement 101: Overview and Best Practices. Geraadpleegd van https://www.webfx.com/blog/web-design/progressive-enhancement/
+-February 11, B. W. C. O. (2018, 19 november). Progressive Enhancement 101: Overview and Best Practices. https://www.webfx.com/blog/web-design/progressive-enhancement/
