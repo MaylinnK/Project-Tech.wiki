@@ -1,2 +1,0 @@
-## Doelgroep
-Gamers die via steam spelen en een vriend zoeken om hun favoriete spel mee te spelen. Met de app kunnen gebruikers hun steam account koppelen, waardoor de app hun gametijd per spel doorkrijgt. Gebaseerd op deze gametijden kan de app de gebruiker koppelen aan andere spelers die ook veel tijd aan dezelfde spellen besteden.
