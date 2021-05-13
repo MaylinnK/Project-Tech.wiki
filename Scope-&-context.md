@@ -24,3 +24,12 @@ console.log(global); // "You can access me from anywhere"
 ```
 
 As you can see, both console logs are now able to access the variable, since it is now outside the function. 
+
+## Sources
+* JavaScript Scope. (z.d.). https://www.w3schools.com/js/js_scope.asp
+
+# Context
+
+
+## Bronnen
+* freeCodeCamp.org. (2020, 1 juni). How to understand the keyword this and context in JavaScript. https://www.freecodecamp.org/news/how-to-understand-the-keyword-this-and-context-in-javascript-cd624c6b74b8/
