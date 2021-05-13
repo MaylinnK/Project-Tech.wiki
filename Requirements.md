@@ -1,5 +1,5 @@
-* Link met steam account
-* Functie om de accounts van anderen te bekijken
-* Matching op basis van 1 gespeeld spel
-* Matching op basis van alle gespeelde spellen.
-* Motivatie per spel
+* Link to Steam account
+* Able to see other player's profiles.
+* Find a match based on 1 game's gametime.
+* Find a match based on all game's gametimes.
+* Player's motivation per game
