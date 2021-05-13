@@ -28,8 +28,34 @@ As you can see, both console logs are now able to access the variable, since it 
 ## Sources
 * JavaScript Scope. (z.d.). https://www.w3schools.com/js/js_scope.asp
 
-# Context
 
+# Context
+Context is the object in which a function is executed. You can refer to this context with `this`.  
+If you use `this` in a function that is executed in the global context, it will refer to the `window` object.
+If you use it in a function that's executed in an object though, it will refer to that object.
+
+```js
+const drinks = [
+  {
+    name: 'Coffee',
+    addictive: true,
+    info: function() {
+      console.log(`${this.name} is ${this.addictive ? '' : 'not '} addictive.`) // "Coffee is addictive"
+    },
+  },
+  {
+    name: 'Celery Juice',
+    addictive: false,
+    info: function() {
+      console.log(`${this.name} is ${this.addictive ? '' : 'not '} addictive.`) // "Celery Juice is not addictive"
+    },
+  },
+]
+
+```
+
+Here you can see `this` is being used in functions that are inside objects. It refers to the `name` and `addictive` inside the function's respective objects.
 
 ## Bronnen
-* freeCodeCamp.org. (2020, 1 juni). How to understand the keyword this and context in JavaScript. https://www.freecodecamp.org/news/how-to-understand-the-keyword-this-and-context-in-javascript-cd624c6b74b8/
+* freeCodeCamp.org. (2020, 1 juni). How to understand the keyword this and context in JavaScript. https://www.freecodecamp.org/news/how-to-understand-the-keyword-this-and-context-in-javascript-cd624c6b74b8/  
+* Understanding Context in JavaScript - Object Literals. (2021b, 10 februari). https://blog.kevinchisholm.com/javascript/context-object-literals/
