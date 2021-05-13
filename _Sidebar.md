@@ -17,6 +17,7 @@
 
 # Client-side
 * [Progressive enhancement](https://github.com/MaylinnK/Project-Tech/wiki/Progressive-enhancement)
+* [Scope & context](https://github.com/MaylinnK/Project-Tech/wiki/Scope-&-context)
 * Component
 
 # Front-end summaries
