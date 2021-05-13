@@ -1,9 +1,8 @@
-* Als ik een spel speel, wil ik met andere mensen spelen, zodat ik mijn motivatie minder snel kwijtraak.
-* Als ik een spel speel, wil ik dit spelen met mensen die er net zo veel motivatie voor hebben als ik, zodat zij niet na een paar dagen afhaken waardoor ik weer alleen speel.
-* Als ik een spel speel, wil ik dat de mensen waar ik mee speel serieus spelen, zodat ik niet steeds verlies door andere spelers.
-* Als ik een spel speel, wil ik mijn statistieken in het spel bijhouden, zodat ik dit kan vergelijken met andere spelers.
-* Als ik een match heb, wil ik meer informatie kunnen zien over deze match, zodat ik een goed beeld krijg van welke spellen zij spelen.
+* When I play a game, I want to play it with other players, so I wont lose my motivation quickly.
+* When I play a game with others, I want them to have as much motivation for it as me, so they wont quit after a few days of playing.
+* When I play a game with others, I want them to take the game seriously, so I wont lose due to them not actually wanting to win.
+* When I play a game, I want to be able to keep track of my statistics in game, so I can compare them to other players.
+* If I have a match with another player, I want to be able to see more information about this player, so I can see what kind of games they play.
 
-
-**Gekozen job story:**  
-Als ik een spel speel, wil ik dit spelen met mensen die er net zo veel motivatie voor hebben als ik, zodat zij niet na een paar dagen afhaken waardoor ik weer alleen speel.
+**Chosen job story:**  
+When I play a game with others, I want them to have as much motivation for it as me, so they wont quit after a few days of playing.
