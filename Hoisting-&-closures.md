@@ -58,3 +58,6 @@ greet();
 In this example you can see how the inner function can access any variables from outer scopes.  
 Variables created inside a function only exist while the function is being executed. Hence, an outer function cannot access variables of an inner function, as that function's variable hasn't been created yet.  
 An inner function can access outer function's variables, as that outer function is still running at that time. Once the functions end, the variables of both functions will no longer exist.
+
+## Sources  
+* Ram, P. (2019, 29 augustus). A simple guide to help you understand closures in JavaScript. https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
