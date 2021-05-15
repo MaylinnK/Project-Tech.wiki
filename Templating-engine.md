@@ -14,3 +14,10 @@ html(lang='en')
      p Pug rocks!
 ```
 * The templating engine I chose to use is EJS. One of the reasons I chose for this is because most people chose for it, making it easier to ask about any issues I might run into later. Another reason is because the way EJS is written is much more understandable to me than Pug or Handlebars.
+
+## Sources
+* Hibbard, J. (2019, 15 mei). A Beginner’s Guide to Pug - SitePoint. https://www.sitepoint.com/a-beginners-guide-to-pug/
+* Pug Tutorial | Complete Introduction to Pugjs. (2020, 18 juni). https://codingshala.com/pug-tutorial/
+* Getting Started – Pug. (z.d.). https://pugjs.org/api/getting-started.html
+* Why developers like Handlebars.js. (z.d.). https://stackshare.io/handlebars
+* Slant - Handlebars.js Review. (z.d.). https://www.slant.co/options/181/%7Ehandlebars-js-review
