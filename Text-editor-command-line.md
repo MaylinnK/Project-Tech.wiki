@@ -6,9 +6,11 @@ Using the terminal in my text editor was a lot more convenient than having it in
 
 ## Themes
 There were, of course, things that bothered me about VSCode too. Like the different syntax. I am a very picky person when it comes to this, but I still tried to get used to VSCode's standard syntax. It didnt work :').  
-So I tried some of the themes I found in the extensions list, like the 'Winter is coming' theme and 'Palenight' theme. I couldn't get used to any of them, so instead of continueing the headache of looking at a new theme every day, I just installed the Atom One Dark Theme extension to change it back to Atom's standard syntax.
+So I tried some of the themes I found in the extensions list, like the 'Winter is coming' theme and 'Palenight' theme. I couldn't get used to any of them, so instead of continueing the headache of looking at a new theme every day, I just installed the Atom One Dark Theme extension to change it back to Atom's standard syntax.  
 
 ![VSCode theme](https://raw.githubusercontent.com/MaylinnK/Project-Tech/main/img/VSCode%20theme.PNG)
+
+Along with the Atom theme, I also installed the EJS Language Support extension, which adds syntax for the EJS code.
 
 ***
 
