@@ -1,11 +1,8 @@
-# Concept
+# Project Tech
 * [Ideas & concept](https://github.com/MaylinnK/Project-Tech/wiki/Idea)
-
-# Configuration
-* Version Control
 * [Text editor/command line](https://github.com/MaylinnK/Project-Tech/wiki/Text-editor-command-line)
-* Coding standards
-* Linters
+* Version Control
+* Refactor
 * Deployment
 
 # Server-side
