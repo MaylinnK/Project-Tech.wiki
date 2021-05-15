@@ -1,8 +1,5 @@
 # Concept
 * [Ideas & concept](https://github.com/MaylinnK/Project-Tech/wiki/Idea)
-* [Job stories](https://github.com/MaylinnK/Project-Tech/wiki/Job-stories)
-* [Requirements](https://github.com/MaylinnK/Project-Tech/wiki/Requirements)
-* [Designs](https://github.com/MaylinnK/Project-Tech/wiki/Schermen)
 
 # Configuration
 * Version Control
