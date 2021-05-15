@@ -67,3 +67,4 @@ I have tried finding a solution for this issue by installing different formatter
 ## Sources
 * Hartikainen, J. (2015, 15 maart). A Comparison of JavaScript Linting Tools - SitePoint. https://www.sitepoint.com/comparison-javascript-linting-tools/
 * Reynolds, F. (2020, 28 mei). 4 options to help you get started linting your JavaScript. https://blog.logrocket.com/four-options-to-help-you-get-started-linting-your-javascript-b4b829828648/
+* Beautify - Visual Studio Marketplace. (z.d.). https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify
