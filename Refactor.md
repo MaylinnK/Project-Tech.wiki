@@ -1,1 +1,1 @@
-Refactoring means to review your code and rewrite it to make it more consistent and organized.
+Refactoring means to review your code and rewrite it to make it more consistent and organized. This won't change the way the code works, but it will help you and others when reading your code or trying to fix something.
