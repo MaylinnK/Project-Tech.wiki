@@ -13,7 +13,6 @@
 * [Progressive enhancement](https://github.com/MaylinnK/Project-Tech/wiki/Progressive-enhancement)
 * [Scope & context](https://github.com/MaylinnK/Project-Tech/wiki/Scope-&-context)
 * [Hoisting & closures](https://github.com/MaylinnK/Project-Tech/wiki/Hoisting-&-closures)
-* Component
 
 # Front-end summaries
 * [Week 1](https://github.com/MaylinnK/Project-Tech/wiki/Week-1)
