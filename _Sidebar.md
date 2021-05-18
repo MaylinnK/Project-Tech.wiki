@@ -7,7 +7,7 @@
 
 # Server-side
 * [Templating engine](https://github.com/MaylinnK/Project-Tech/wiki/Templating-engine)
-* Database structure
+* [https://github.com/MaylinnK/Project-Tech/wiki/Database-structure](Database structure)
 
 # Client-side
 * [Progressive enhancement](https://github.com/MaylinnK/Project-Tech/wiki/Progressive-enhancement)
