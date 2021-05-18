@@ -1,9 +1,9 @@
 # Project Tech
 * [Ideas & concept](https://github.com/MaylinnK/Project-Tech/wiki/Idea)
 * [Text editor/command line](https://github.com/MaylinnK/Project-Tech/wiki/Text-editor-command-line)
-* Version Control
+* [Version control](https://github.com/MaylinnK/Project-Tech/wiki/Version-control)
 * Refactor
-* Deployment
+* [Deployment](https://github.com/MaylinnK/Project-Tech/wiki/Deployment)
 
 # Server-side
 * [Templating engine](https://github.com/MaylinnK/Project-Tech/wiki/Templating-engine)
