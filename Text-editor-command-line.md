@@ -71,3 +71,8 @@ I have tried finding a solution for this issue by installing different formatter
 * Reynolds, F. (2020, 28 mei). 4 options to help you get started linting your JavaScript. https://blog.logrocket.com/four-options-to-help-you-get-started-linting-your-javascript-b4b829828648/
 * Beautify - Visual Studio Marketplace. (z.d.). https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify
 * Prettier - Code formatter - Visual Studio Marketplace. (z.d.). Geraadpleegd van https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+
+# CLI
+I didn't actually use the seperate terminal for very long. I tried using Ubuntu at the start, but there was a problem after installing it where my root folder was somewhere very deep inside my C drive. I couldn't figure out how to fix it and was hesitant to start messing around with the dot-files, so I started using the windows CMD instead.  
+Using this still cost me a lot of time, since I kept needing to find the right file im working in. When I started using VSCode, I saw i could use the terminal inside the editor and I pretty much stuck to that since then.  
+The only thing I changed about the terminal is the cursor, so it doesn't look like a block anymore.
