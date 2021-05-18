@@ -2,7 +2,7 @@
 * [Ideas & concept](https://github.com/MaylinnK/Project-Tech/wiki/Idea)
 * [Text editor/command line](https://github.com/MaylinnK/Project-Tech/wiki/Text-editor-command-line)
 * [Version control](https://github.com/MaylinnK/Project-Tech/wiki/Version-control)
-* Refactor
+* [Refactor](https://github.com/MaylinnK/Project-Tech/wiki/Refactor)
 * [Deployment](https://github.com/MaylinnK/Project-Tech/wiki/Deployment)
 
 # Server-side
