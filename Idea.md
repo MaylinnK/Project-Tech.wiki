@@ -12,7 +12,7 @@ With the app, user can connect to their steam account to see their gametimes. Us
 * If I have a match with another player, I want to be able to see more information about this player, so I can see what kind of games they play.
 
 **Chosen job story:**  
-When I play a game with others, I want them to have as much motivation for it as me, so they wont quit after a few days of playing.
+When I play a game with others, I want them to play the game as much as me, so i won't have to worry about them quitting after a few days.
 
 ## Requirements
 * Link to Steam account
