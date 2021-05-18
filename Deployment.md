@@ -1,4 +1,4 @@
-# Deployment
+# Heroku
 For deploying my app, I picked Heroku. My reason for this is because it was highly recommended for beginners. Lots of others are also using Heroku, so it would be easier to troubleshoot if I did run into a problem at some point.  
 My first problem was after pushing the source code on Heroku. I clicked the link and got this application error.
 
