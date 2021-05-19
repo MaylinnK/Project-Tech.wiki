@@ -23,3 +23,12 @@ Writing your website this way means the most important part, the content, will b
 -Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
 -February 11, B. W. C. O. (2018, 19 november). Progressive Enhancement 101: Overview and Best Practices. https://www.webfx.com/blog/web-design/progressive-enhancement/
+
+# My screens
+## HTML only
+![No CSS1](https://raw.githubusercontent.com/MaylinnK/Project-Tech/main/img/nocss%20form.PNG)
+![No CSS2](https://raw.githubusercontent.com/MaylinnK/Project-Tech/main/img/nocss%20form%202.PNG)
+
+## HTML + CSS
+![Match1](https://raw.githubusercontent.com/MaylinnK/Project-Tech/main/img/match1.PNG)
+![Match2](https://raw.githubusercontent.com/MaylinnK/Project-Tech/main/img/match.PNG)
