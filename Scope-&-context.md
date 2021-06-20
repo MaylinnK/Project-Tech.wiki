@@ -108,7 +108,7 @@ const drinks = [
 Here you can see `this` is being used in functions that are inside objects. It refers to the `name` and `addictive` inside the function's respective objects.
 
 ### Call, apply and bind methods
-When working with `this`, theres certain methods you can use to decide what `this` should refer to. Using the `call()` and `apply()` methods when activating a function will allow you to bind an object to a function and will instantly run the function. You can also give a value to the function's parameter. The `call()` accept both arrays and a single parameter value, while `apply()` will only accept arrays.
+When working with `this`, there's certain methods you can use to decide what `this` should refer to. Using the `call()` and `apply()` methods when activating a function will allow you to bind an object to a function and will instantly run the function. You can also give a value to the function's parameter. The `call()` method accepts both arrays and as well as single parameter value, while `apply()` will only accept arrays.
 
 ```js
 const user = { 
@@ -123,7 +123,7 @@ function displayDetails(username) {
 displayDetails.call(user, "RiiKyuu"); // User RiiKyuu is a level 47, competitive player.
 
 ```
-In this example you can see how the `call()` method works. First it calls on the function, then it refers to the object that `this` will refer to. Lastly it will accept a value for the username parameter. If I had used `apply()` instead, I wouldve had to write `["RiiKyuu"]` instead.  
+In this example you can see how the `call()` method works. First it calls on the function, then it refers to the object that `this` will refer to. Lastly it will accept a value for the username parameter. If I had used `apply()` instead, I would've had to write `["RiiKyuu"]` instead.  
 
 ```js
 const user = { 
@@ -141,7 +141,7 @@ userDetails; // User RiiKyuu is a level 47, competitive player.
 
 ```
 
-The `bind()` method will bind an object to a function, but it won't run the function like the previous two methods.
+The `bind()` method will bind an object to a function, same as the `call()` and `apply()` methods, however it won't run the code. This method can be used to bind an object to a function so you can easily activate it later.
 
 ## Sources
 * Goldberg, O. (2018, July 3). Javascript: call(), apply() and bind() - Omer Goldberg. Medium. https://medium.com/@omergoldberg/javascript-call-apply-and-bind-e5c27301f7bb
