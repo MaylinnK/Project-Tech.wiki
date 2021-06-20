@@ -23,10 +23,19 @@ function globalScope() {
 console.log(global); // "You can access me from anywhere"
 ```
 
-As you can see, both console logs are now able to access the variable, since it is now outside the function. 
+As you can see, both console logs are now able to access the variable, since it is now outside the function.  
+A local scope can be split into two different scopes. A function scope or a block scope. A function scope is exactly what the name says, it's the scope inside of the function's curly brackets.
+
+```js
+function scope() {
+  // This is the function scope
+}
+```
 
 ## Sources
 * JavaScript Scope. (z.d.). https://www.w3schools.com/js/js_scope.asp
+* Buna, S. (2016, December 8). Function scopes and block scopes in javascript. JSComplete. https://medium.com/edge-coders/function-scopes-and-block-scopes-in-javascript-25bbd7f293d7
+* Cardillo, J. (2018, June 21). The Difference Between Function and Block Scope in JavaScript. Medium. https://josephcardillo.medium.com/the-difference-between-function-and-block-scope-in-javascript-4296b2322abe
 
 
 # Context
