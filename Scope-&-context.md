@@ -107,6 +107,44 @@ const drinks = [
 
 Here you can see `this` is being used in functions that are inside objects. It refers to the `name` and `addictive` inside the function's respective objects.
 
-## Bronnen
+### Call, apply and bind methods
+When working with `this`, theres certain methods you can use to decide what `this` should refer to. Using the `call()` and `apply()` methods when activating a function will allow you to bind an object to a function and will instantly run the function. You can also give a value to the function's parameter. The `call()` accept both arrays and a single parameter value, while `apply()` will only accept arrays.
+
+```js
+const user = { 
+    playstyle: "competitive",
+    level: 47,
+}
+
+function displayDetails(username) {
+    console.log("User " + username + " is a level " this.level + ", "+ this.playstyle +" player.");
+}
+
+displayDetails.call(user, "RiiKyuu"); // User RiiKyuu is a level 47, competitive player.
+
+```
+In this example you can see how the `call()` method works. First it calls on the function, then it refers to the object that `this` will refer to. Lastly it will accept a value for the username parameter. If I had used `apply()` instead, I wouldve had to write `["RiiKyuu"]` instead.  
+
+```js
+const user = { 
+    playstyle: "competitive",
+    level: 47,
+
+    function displayDetails(username) {
+        console.log("User " + username + " is a level " this.level + ", "+ this.playstyle +" player.");
+    }
+}
+
+const userDetails = user.displayDetails.call(user, "RiiKyuu");
+
+userDetails; // User RiiKyuu is a level 47, competitive player.
+
+```
+
+The `bind()` method will bind an object to a function, but it won't run the function like the previous two methods.
+
+## Sources
+* Goldberg, O. (2018, July 3). Javascript: call(), apply() and bind() - Omer Goldberg. Medium. https://medium.com/@omergoldberg/javascript-call-apply-and-bind-e5c27301f7bb
+* Learn & Solve : call(), apply() and bind() methods in JavaScript. (n.d.). CodinGame. Retrieved June 20, 2021, from https://www.codingame.com/playgrounds/9799/learn-solve-call-apply-and-bind-methods-in-javascript
 * freeCodeCamp.org. (2020, 1 juni). How to understand the keyword this and context in JavaScript. https://www.freecodecamp.org/news/how-to-understand-the-keyword-this-and-context-in-javascript-cd624c6b74b8/  
 * Understanding Context in JavaScript - Object Literals. (2021b, 10 februari). https://blog.kevinchisholm.com/javascript/context-object-literals/
