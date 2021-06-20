@@ -24,13 +24,55 @@ console.log(global); // "You can access me from anywhere"
 ```
 
 As you can see, both console logs are now able to access the variable, since it is now outside the function.  
-A local scope can be split into two different scopes. A function scope or a block scope. A function scope is exactly what the name says, it's the scope inside of the function's curly brackets.
+
+### Function scope & block scope
+A local scope can be either a function scope or a block scope. A function scope is exactly what the name says, it's the scope inside of a function's curly brackets.
 
 ```js
 function scope() {
-  // This is the function scope
+  // This is a function scope
 }
 ```
+
+A block scope is the scope inside the curly brackets of an if-statement or a for loop. 
+
+```js
+if (3 == '3') {
+  // This is a block scope
+}
+```
+
+Another difference between these two scopes is how certain variables behave inside these scopes. For example, var has a function scope. This means if it is declared inside of a function, it will not exist outside of it. So if you try to access a var from outside the function it was declared in, you will get a reference error. 
+
+```js
+function scope() {
+  var functionScope = "I have a function scope";
+}
+functionScope; // ReferenceError: functionScope is not defined (in this scope)
+```
+
+However, because var has a function scope, it will not be 'contained' inside a block scope. If you declare a var inside a block scope, it will instead be considered a global variable. Meaning it will be accessible from outside that block scope.
+
+```js
+if (1 == 1) {
+  var functionScope = "I have a function scope";
+}
+console.log(functionScope) // "I have a function scope"
+```
+
+With ES6 we got a new way of declaring variables with const and let. Const and let both have block scopes, so if u were to run the same if-statement above with a let instead of a var, the console.log would give undefined. This is because a let has a block scope, so it is 'contained' inside the if-statement and does not exist outside it.  
+So when choosing how to define a variable, it's best to choose between const or let, because those two have a block scope. This means it will be less likely to become buggy when writing many different variables, because the ones inside if-statements will not exist outside the statement, which is how it should be.  
+Whether you pick const or let depends on whether the variable will change later on. A cont is a constant variable, meaning the value can't be rewritten.  
+So let's say you want to do something like this:
+
+```js
+let rewrite = 1;
+  if (1 == 1){
+    rewrite = 2
+  }
+```
+
+You have to do this with a let, as a const will not let you rewrite its value.
 
 ## Sources
 * JavaScript Scope. (z.d.). https://www.w3schools.com/js/js_scope.asp
